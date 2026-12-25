@@ -1,0 +1,32 @@
+{
+  "dataset_hash": "e48c903c054b0be4b97c64cd459590deba9b20163fb8e899d67466e3a58930eb",
+  "seed": 42,
+  "configuration": {
+    "name": "RF depth=10 leaf=5",
+    "algorithm": "RF",
+    "kind": "extended",
+    "impute": "median",
+    "cat": "missing",
+    "scale": "none",
+    "C": 1,
+    "weight": 5,
+    "depth": 10,
+    "leaf": 5,
+    "k": 15,
+    "criterion": "gini",
+    "include_campaign": true,
+    "include_duration": false,
+    "cap": false,
+    "indicator": true
+  },
+  "budget": 0.15,
+  "minimum_precision": 0.25,
+  "maximum_call_share": 0.3,
+  "beta": 1.5,
+  "package_versions": {
+    "python": "3.11.0",
+    "pandas": "2.2.3",
+    "numpy": "2.2.4",
+    "sklearn": "1.6.1"
+  }
+}

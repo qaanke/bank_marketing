@@ -1,0 +1,24 @@
+name,algorithm,kind,impute,cat,scale,C,weight,depth,leaf,k,criterion,include_campaign,include_duration,cap,indicator
+LR mean missing,LR,extended,mean,missing,robust,1.0,5,6,15,15,gini,True,False,False,True
+LR mean frequent,LR,extended,mean,frequent,robust,1.0,5,6,15,15,gini,True,False,False,True
+LR median missing,LR,extended,median,missing,robust,1.0,5,6,15,15,gini,True,False,False,True
+LR median frequent,LR,extended,median,frequent,robust,1.0,5,6,15,15,gini,True,False,False,True
+LR basic recency,LR,basic,median,missing,robust,1.0,5,6,15,15,gini,True,False,False,True
+LR numeric recency,LR,numeric,median,missing,robust,1.0,5,6,15,15,gini,True,False,False,True
+LR C=0.1 weight=5,LR,extended,median,missing,robust,0.1,5,6,15,15,gini,True,False,False,True
+LR C=1 weight=1,LR,extended,median,missing,robust,1.0,1,6,15,15,gini,True,False,False,True
+LR C=1 weight=8,LR,extended,median,missing,robust,1.0,8,6,15,15,gini,True,False,False,True
+LR C=10 weight=5,LR,extended,median,missing,robust,10.0,5,6,15,15,gini,True,False,False,True
+DT depth=3 gini,DT,extended,median,missing,none,1.0,5,3,15,15,gini,True,False,False,True
+DT depth=3 entropy,DT,extended,median,missing,none,1.0,5,3,15,15,entropy,True,False,False,True
+DT depth=6 gini,DT,extended,median,missing,none,1.0,5,6,15,15,gini,True,False,False,True
+DT depth=6 entropy,DT,extended,median,missing,none,1.0,5,6,15,15,entropy,True,False,False,True
+DT depth=10 gini,DT,extended,median,missing,none,1.0,5,10,15,15,gini,True,False,False,True
+DT depth=10 entropy,DT,extended,median,missing,none,1.0,5,10,15,15,entropy,True,False,False,True
+KNN k=5,KNN,extended,median,missing,minmax,1.0,5,6,15,5,gini,True,False,False,True
+KNN k=15,KNN,extended,median,missing,minmax,1.0,5,6,15,15,gini,True,False,False,True
+KNN k=30,KNN,extended,median,missing,minmax,1.0,5,6,15,30,gini,True,False,False,True
+RF depth=5 leaf=10,RF,extended,median,missing,none,1.0,5,5,10,15,gini,True,False,False,True
+RF depth=10 leaf=5,RF,extended,median,missing,none,1.0,5,10,5,15,gini,True,False,False,True
+HGB depth=4,HGB,extended,median,missing,none,1.0,5,4,15,15,gini,True,False,False,True
+Dummy prior,Dummy,extended,median,missing,none,1.0,5,6,15,15,gini,True,False,False,True

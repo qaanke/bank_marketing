@@ -1,0 +1,9 @@
+Budget_pct,Calls,Subscribers_found,Subscribers_missed,Recall_pct,Precision_pct,Calls_per_subscriber,Selected_in_CV
+5.0,45,22,82,21.15,48.89,2.05,False
+10.0,90,36,68,34.62,40.0,2.5,False
+15.0,135,45,59,43.27,33.33,3.0,True
+20.0,181,57,47,54.81,31.49,3.18,False
+25.0,226,66,38,63.46,29.2,3.42,False
+30.0,271,67,37,64.42,24.72,4.04,False
+40.0,362,77,27,74.04,21.27,4.7,False
+50.0,452,87,17,83.65,19.25,5.2,False

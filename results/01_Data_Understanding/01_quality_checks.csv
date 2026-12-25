@@ -1,0 +1,23 @@
+check,count
+duplicate rows,0
+repeated predictor rows,0
+missing target,0
+invalid target,0
+invalid age,0
+invalid month,0
+invalid calendar day,0
+negative duration,0
+campaign below one,0
+pdays below -1,0
+negative previous,0
+inconsistent prior contact,0
+outcome without history,0
+invalid default,0
+invalid housing,0
+invalid loan,0
+fractional age,0
+fractional day,0
+fractional duration,0
+fractional campaign,0
+fractional pdays,0
+fractional previous,0
