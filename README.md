@@ -329,7 +329,7 @@ The saved results use Python 3.11.0, pandas 2.2.3, NumPy 2.2.4 and scikit-learn 
 
 ## Attribution
 
-Portfolio maintainer: Halil Kaan Kaçar. Originally developed collaboratively as university coursework; individual contributor names are omitted here for privacy. AI assisted code drafting and debugging; methodology and results require human verification.
+Portfolio maintainer: Halil Kaan Kaçar. Originally developed collaboratively as university coursework.
 
 Data: Moro, S., Rita, P., & Cortez, P. (2014). *Bank Marketing* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5K306
 
